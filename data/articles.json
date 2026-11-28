@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+  "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+  "fecha": "2026-11-28T14:00:00+00:00",
+  "fuente": "TechCrunch",
+  "imagen": "",
+  "titulo": "Sakana AI busca potenciar la competitividad de Japón con modelos locales",
+  "resumen": "La startup Sakana AI desarrolla modelos de inteligencia artificial propios adaptados a las necesidades de Japón. Su director ejecutivo destacó que esta iniciativa busca impulsar la economía y la industria tecnológica del país asiático más allá de la seguridad nacional.",
+  "importa": "Demuestra cómo los países buscan soberanía tecnológica mediante el desarrollo de inteligencia artificial adaptada a sus mercados locales.",
+  "categoria": "Empresas",
+  "hue": 135
+ },
+ {
   "id": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
   "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
   "fecha": "2026-11-26T20:03:54+00:00",
@@ -4786,17 +4798,5 @@
   "importa": "Refleja la fuerte influencia e inversión que figuras históricas de Silicon Valley mantienen en las startups líderes de la carrera por la inteligencia artificial.",
   "categoria": "Empresas",
   "hue": 54
- },
- {
-  "id": "https://techcrunch.com/2026/10/20/metas-muse-hits-10m-u-s-downloads-in-40-days-a-milestone-reached-by-only-11-other-apps/",
-  "link": "https://techcrunch.com/2026/10/20/metas-muse-hits-10m-u-s-downloads-in-40-days-a-milestone-reached-by-only-11-other-apps/",
-  "fecha": "2026-10-20T17:12:48+00:00",
-  "fuente": "TechCrunch",
-  "imagen": "",
-  "titulo": "Muse de Meta alcanza 10 millones de descargas en EE. UU. en tiempo récord",
-  "resumen": "La nueva aplicación de Meta consiguió registrar diez millones de descargas en el mercado estadounidense en apenas 40 días, una marca histórica lograda por muy pocas plataformas. Además, los datos revelan que la herramienta mantiene niveles de retención de usuarios superiores a los de sus principales competidores en el sector.",
-  "importa": "Confirma el poder de distribución de Meta y su capacidad para fidelizar a los usuarios en un mercado saturado de asistentes de inteligencia artificial.",
-  "categoria": "Herramientas",
-  "hue": 10
  }
 ]
