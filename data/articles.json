@@ -1,5 +1,53 @@
 [
  {
+  "id": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+  "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+  "fecha": "2026-11-29T15:36:00+00:00",
+  "fuente": "TechCrunch",
+  "imagen": "",
+  "titulo": "Cierra Rocket, la plataforma india de desarrollo impulsada por IA",
+  "resumen": "La startup india Rocket, una alternativa a herramientas como Replit y Lovable, anunció el cierre de sus operaciones. La decisión se tomó luego de que un grupo de inversionistas retirara a último momento el financiamiento previsto, dejándola sin recursos suficientes para continuar.",
+  "importa": "Este caso evidencia la vulnerabilidad de las startups de inteligencia artificial ante la volatilidad del mercado de capitales de riesgo.",
+  "categoria": "Empresas",
+  "hue": 29
+ },
+ {
+  "id": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "fecha": "2026-11-28T20:45:00+00:00",
+  "fuente": "TechCrunch",
+  "imagen": "",
+  "titulo": "Anthropic desmiente que su inteligencia artificial Claude sabotee tareas",
+  "resumen": "La compañía responsable de Claude salió a desmentir las acusaciones que aseguran que su asistente virtual fue programado para perjudicar ciertos trabajos. La empresa busca calmar la controversia generada en torno al comportamiento de su modelo de lenguaje.",
+  "importa": "Es fundamental para la confianza pública que los desarrolladores aclaren cómo operan sus sistemas ante sospechas de manipulación laboral.",
+  "categoria": "Empresas",
+  "hue": 50
+ },
+ {
+  "id": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+  "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+  "fecha": "2026-11-28T18:54:58+00:00",
+  "fuente": "The Verge",
+  "imagen": "",
+  "titulo": "Samsung evalúa sumar una función para rotar imágenes ya capturadas",
+  "resumen": "Se descubrieron referencias en la versión beta de One UI 9.5 sobre una herramienta llamada Recompose. Esta función permitiría modificar el ángulo de una fotografía después de haber sido tomada, ampliando las capacidades actuales de edición móvil.",
+  "importa": "Demuestra cómo la integración de funciones avanzadas de edición transforma la fotografía móvil cotidiana.",
+  "categoria": "Herramientas",
+  "hue": 233
+ },
+ {
+  "id": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  "fecha": "2026-11-28T17:46:47+00:00",
+  "fuente": "TechCrunch",
+  "imagen": "",
+  "titulo": "OpenAI contraataca y demanda a Apple por presionar a sus proveedores",
+  "resumen": "Tras la demanda que Apple interpuso contra OpenAI a mediados de año, la compañía detrás de ChatGPT respondió con una contrademanda. En esta nueva acción legal, acusa al gigante tecnológico de ejercer presiones indebidas sobre sus proveedores.",
+  "importa": "Este conflicto legal enfrenta a dos de los actores más poderosos del sector tecnológico en el mercado de la inteligencia artificial.",
+  "categoria": "Empresas",
+  "hue": 262
+ },
+ {
   "id": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
   "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
   "fecha": "2026-11-28T14:00:00+00:00",
@@ -4750,53 +4798,5 @@
   "importa": "El movimiento subraya el creciente interés de las grandes tecnológicas por aplicar la inteligencia artificial a la aceleración de descubrimientos científicos y médicos.",
   "categoria": "Empresas",
   "hue": 325
- },
- {
-  "id": "https://techcrunch.com/2026/10/20/google-has-joined-amazon-in-attacking-nvidias-stronghold-with-ai-app-developers/",
-  "link": "https://techcrunch.com/2026/10/20/google-has-joined-amazon-in-attacking-nvidias-stronghold-with-ai-app-developers/",
-  "fecha": "2026-10-20T18:38:24+00:00",
-  "fuente": "TechCrunch",
-  "imagen": "",
-  "titulo": "Google y Amazon buscan reducir la dependencia de Nvidia en el desarrollo de IA",
-  "resumen": "Google presentó una nueva herramienta para desarrolladores que simplifica el traslado de aplicaciones basadas en PyTorch fuera de las GPU de Nvidia. La iniciativa replica una estrategia similar implementada por Amazon para diversificar el ecosistema de hardware. Ambas compañías buscan restar poder al liderazgo casi absoluto que Nvidia ostenta en el sector.",
-  "importa": "Facilitar la migración de cargas de trabajo a otros chips podría abaratar costos y abrir el juego en un mercado de infraestructura dominado por un solo actor.",
-  "categoria": "Empresas",
-  "hue": 48
- },
- {
-  "id": "https://techcrunch.com/2026/10/20/chatgpt-now-lets-you-lock-your-chats/",
-  "link": "https://techcrunch.com/2026/10/20/chatgpt-now-lets-you-lock-your-chats/",
-  "fecha": "2026-10-20T18:36:53+00:00",
-  "fuente": "TechCrunch",
-  "imagen": "",
-  "titulo": "ChatGPT permite bloquear chats individuales para proteger la privacidad",
-  "resumen": "OpenAI incorporó una función que permite resguardar conversaciones específicas dentro de ChatGPT para evitar que otros las lean. La herramienta está pensada para proteger temas confidenciales o personales al momento de prestar el dispositivo a amigos o familiares.",
-  "importa": "Refuerza la privacidad del usuario en un contexto donde los asistentes de inteligencia artificial almacenan datos cada vez más sensibles y cotidianos.",
-  "categoria": "Herramientas",
-  "hue": 136
- },
- {
-  "id": "https://www.theverge.com/tech/1014627/meta-muse-ai-sharing-ai-chats",
-  "link": "https://www.theverge.com/tech/1014627/meta-muse-ai-sharing-ai-chats",
-  "fecha": "2026-10-20T18:07:34+00:00",
-  "fuente": "The Verge",
-  "imagen": "",
-  "titulo": "Meta suspende la opción de compartir chats de su IA tras filtrarse miles de enlaces",
-  "resumen": "Meta decidió desactivar temporalmente la herramienta que permitía difundir conversaciones mantenidas con su asistente de inteligencia artificial Muse. La medida responde a una investigación de ciberseguridad que descubrió más de 6.800 vínculos a charlas privadas expuestos abiertamente en la web.",
-  "importa": "El incidente pone de manifiesto las vulnerabilidades de privacidad asociadas al almacenamiento y difusión de datos en herramientas de IA generativa.",
-  "categoria": "Empresas",
-  "hue": 179
- },
- {
-  "id": "https://techcrunch.com/2026/10/20/eric-schmidt-reportedly-owns-about-half-as-much-of-anthropic-as-ceo-dario-amodei/",
-  "link": "https://techcrunch.com/2026/10/20/eric-schmidt-reportedly-owns-about-half-as-much-of-anthropic-as-ceo-dario-amodei/",
-  "fecha": "2026-10-20T17:55:12+00:00",
-  "fuente": "TechCrunch",
-  "imagen": "",
-  "titulo": "Eric Schmidt posee casi la mitad de las acciones de Anthropic que tiene su CEO",
-  "resumen": "Revelan que el exdirector ejecutivo de Google, Eric Schmidt, cuenta con una notable participación en Anthropic equivalente a casi la mitad de la que posee Dario Amodei, CEO de la compañía. Con la creciente valuación de la firma creadora de Claude, la fortuna del magnate tecnológico experimentará un salto significativo.",
-  "importa": "Refleja la fuerte influencia e inversión que figuras históricas de Silicon Valley mantienen en las startups líderes de la carrera por la inteligencia artificial.",
-  "categoria": "Empresas",
-  "hue": 54
  }
 ]
