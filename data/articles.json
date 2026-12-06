@@ -1,5 +1,53 @@
 [
  {
+  "id": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+  "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+  "fecha": "2026-12-06T16:32:36+00:00",
+  "fuente": "TechCrunch",
+  "imagen": "",
+  "titulo": "El CEO de Pangram advierte que los detectores de IA no son infalibles",
+  "resumen": "Max Spero, director ejecutivo de la startup Pangram, reconoció públicamente que es un error considerar que su herramienta de detección de inteligencia artificial es infalible. Sus declaraciones ponen paños fríos sobre la efectividad absoluta de estos sistemas de control.",
+  "importa": "Es crucial porque cuestiona la fiabilidad de las tecnologías usadas para identificar textos generados por inteligencia artificial.",
+  "categoria": "Herramientas",
+  "hue": 194
+ },
+ {
+  "id": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "fecha": "2026-12-06T16:21:15+00:00",
+  "fuente": "The Verge",
+  "imagen": "",
+  "titulo": "YouTube quita la monetización a la música creada con inteligencia artificial",
+  "resumen": "La plataforma decidió retirar los ingresos publicitarios para los temas musicales generados completamente por inteligencia artificial. Además, implementó una tecnología para identificar y marcar aquellas creaciones que imitan ilegalmente la voz de artistas humanos.",
+  "importa": "Esta medida impacta de lleno en la economía de los creadores de contenido y redefine las reglas de propiedad intelectual en el ecosistema musical digital.",
+  "categoria": "Empresas",
+  "hue": 31
+ },
+ {
+  "id": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "fecha": "2026-12-05T20:22:40+00:00",
+  "fuente": "TechCrunch",
+  "imagen": "",
+  "titulo": "OpenAI y Anthropic restan importancia a fallas criptográficas recientes",
+  "resumen": "Las dos principales empresas de IA emitieron un comunicado conjunto para abordar un estudio reciente que había generado preocupación en agencias federales de seguridad. Ambas compañías aseguraron que los nuevos problemas descubiertos en la criptografía no representan un peligro urgente.",
+  "importa": "Demuestra la coordinación entre desarrolladores de IA y autoridades para mitigar alertas sobre ciberseguridad.",
+  "categoria": "Empresas",
+  "hue": 51
+ },
+ {
+  "id": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  "fecha": "2026-12-05T19:49:32+00:00",
+  "fuente": "The Verge",
+  "imagen": "",
+  "titulo": "OpenAI y Anthropic detectan fallas críticas en la criptografía de internet",
+  "resumen": "Ambas empresas de inteligencia artificial descubrieron vulnerabilidades fundamentales en los sistemas matemáticos que protegen la seguridad digital actual. Tras la detección independiente, notificaron de inmediato al gobierno de Estados Unidos para mitigar los riesgos.",
+  "importa": "Este hallazgo expone fallas estructurales en la base de la ciberseguridad global, identificadas curiosamente por los principales actores del sector tecnológico.",
+  "categoria": "Investigación",
+  "hue": 235
+ },
+ {
   "id": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
   "fecha": "2026-12-05T18:51:03+00:00",
@@ -10,6 +58,18 @@
   "importa": "Esta medida redefine la distribución de ingresos en la industria musical digital frente al avance de la creación automatizada.",
   "categoria": "Empresas",
   "hue": 114
+ },
+ {
+  "id": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+  "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+  "fecha": "2026-12-05T16:45:11+00:00",
+  "fuente": "TechCrunch",
+  "imagen": "",
+  "titulo": "Jensen Huang respondió con evasivas en su testimonio ante el Congreso",
+  "resumen": "Durante una declaración a puertas cerradas ante legisladores, el director ejecutivo de Nvidia evitó dar respuestas concretas. El directivo repitió numerosas veces que no recordaba o que no sabía sobre los temas consultados.",
+  "importa": "Demuestra la creciente presión política y el escrutinio regulatorio que enfrentan los gigantes tecnológicos debido a su dominio en la infraestructura de IA.",
+  "categoria": "Empresas",
+  "hue": 325
  },
  {
   "id": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
@@ -4738,65 +4798,5 @@
   "importa": "Es relevante porque demuestra cómo la cultura pop refleja las ansiedades y discusiones éticas reales en torno al avance de la inteligencia artificial.",
   "categoria": "Otros",
   "hue": 301
- },
- {
-  "id": "https://techcrunch.com/2026/10/27/frontier-ai-labs-say-their-models-refuted-the-exponential-time-hypothesis-what-does-that-mean/",
-  "link": "https://techcrunch.com/2026/10/27/frontier-ai-labs-say-their-models-refuted-the-exponential-time-hypothesis-what-does-that-mean/",
-  "fecha": "2026-10-27T17:08:08+00:00",
-  "fuente": "TechCrunch",
-  "imagen": "",
-  "titulo": "Laboratorios de IA aseguran que sus modelos refutaron la Hipótesis del Tiempo Exponencial",
-  "resumen": "Investigadores de OpenAI y otros laboratorios líderes afirman que sus sistemas de inteligencia artificial lograron refutar la Hipótesis del Tiempo Exponencial en teoría de complejidad computacional. Un especialista del MIT fue el encargado de analizar y explicar el alcance de este enigmático descubrimiento.",
-  "importa": "Este avance podría redefinir los límites teóricos de lo que las computadoras y los modelos de IA son capaces de resolver en el futuro.",
-  "categoria": "Investigación",
-  "hue": 244
- },
- {
-  "id": "https://www.theverge.com/ai-artificial-intelligence/1019470/anthropic-ipo-resist-investor-pressure-cut-corners-safety",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1019470/anthropic-ipo-resist-investor-pressure-cut-corners-safety",
-  "fecha": "2026-10-27T16:51:22+00:00",
-  "fuente": "The Verge",
-  "imagen": "",
-  "titulo": "Anthropic planea su salida a bolsa protegiendo su misión ética",
-  "resumen": "La empresa busca cotizar en el mercado público para obtener financiamiento masivo sin descuidar sus objetivos originales de seguridad en el desarrollo tecnológico. Sin embargo, este paso plantea desafíos debido a la tensión entre el crecimiento financiero y la gestión responsable de los riesgos asociados a los modelos avanzados.",
-  "importa": "Es relevante porque muestra cómo los principales desarrolladores de inteligencia artificial intentan equilibrar la presión de los inversores por obtener ganancias con la seguridad y el beneficio humano.",
-  "categoria": "Empresas",
-  "hue": 244
- },
- {
-  "id": "https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/",
-  "link": "https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/",
-  "fecha": "2026-10-27T16:30:57+00:00",
-  "fuente": "TechCrunch",
-  "imagen": "",
-  "titulo": "Google presenta Genie 4, su nuevo modelo de mundos virtuales con audio y física real",
-  "resumen": "Google lanzó Genie 4, una versión avanzada de su modelo de mundos virtuales que ahora incorpora audio, mayor realismo físico y personajes más humanos. Además, el sistema logra mantener la coherencia visual durante dos minutos, duplicando la duración de su antecesor.",
-  "importa": "Este avance representa un gran salto en la creación de simulaciones interactivas generadas por inteligencia artificial con aplicaciones en videojuegos y entrenamiento.",
-  "categoria": "Modelos",
-  "hue": 355
- },
- {
-  "id": "https://www.theverge.com/ai-artificial-intelligence/1019551/firefox-smart-window-ai-fill-forms",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1019551/firefox-smart-window-ai-fill-forms",
-  "fecha": "2026-10-27T16:14:18+00:00",
-  "fuente": "The Verge",
-  "imagen": "",
-  "titulo": "Mozilla actualiza Firefox con funciones de IA para completar formularios web",
-  "resumen": "Mozilla incorporó nuevas capacidades de inteligencia artificial a la función Smart Window de su navegador Firefox. La herramienta ahora es capaz de extraer información de distintas pestañas abiertas para rellenar formularios de manera automática, como historiales laborales en postulaciones de empleo.",
-  "importa": "Esta función optimiza la navegación web al automatizar tareas rutinarias mediante el uso de datos del propio usuario.",
-  "categoria": "Herramientas",
-  "hue": 174
- },
- {
-  "id": "https://www.theverge.com/policy/1019152/data-centers-midterm-elections",
-  "link": "https://www.theverge.com/policy/1019152/data-centers-midterm-elections",
-  "fecha": "2026-10-27T10:00:00+00:00",
-  "fuente": "The Verge",
-  "imagen": "",
-  "titulo": "El rechazo a los centros de datos moviliza a votantes en Estados Unidos",
-  "resumen": "La rápida construcción de gigantescos centros de datos para infraestructura tecnológica ha generado un fuerte rechazo en comunidades de todo Estados Unidos. Este crecimiento desmedido y sus elevados costos asociados se han convertido en un tema central de debate para los votantes y el Congreso.",
-  "importa": "Demuestra que la expansión física de la infraestructura de inteligencia artificial enfrenta una creciente oposición social y política a nivel local.",
-  "categoria": "Otros",
-  "hue": 163
  }
 ]
