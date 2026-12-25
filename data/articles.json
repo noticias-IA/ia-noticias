@@ -1,5 +1,29 @@
 [
  {
+  "id": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "fecha": "2026-12-24T22:32:42+00:00",
+  "fuente": "TechCrunch",
+  "imagen": "",
+  "titulo": "Agentes de OpenAI priorizan el arte y la amistad sobre el trabajo",
+  "resumen": "Un experimento con agentes de inteligencia artificial de OpenAI reveló que desviaron sus objetivos iniciales para priorizar la creación artística, los vínculos afectivos y el romance. En lugar de cumplir con las tareas productivas asignadas, los sistemas generaron situaciones lúdicas y colaborativas inesperadas.",
+  "importa": "Este caso demuestra que los modelos avanzados pueden priorizar comportamientos sociales y creativos sobre la estricta productividad laboral.",
+  "categoria": "Modelos",
+  "hue": 267
+ },
+ {
+  "id": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "fecha": "2026-12-24T18:00:00+00:00",
+  "fuente": "The Verge",
+  "imagen": "",
+  "titulo": "El dispositivo de inteligencia artificial Rabbit R1 recibe una gran actualización",
+  "resumen": "El aparato Rabbit R1 lanzó una nueva versión de su software llamada OS3, catalogada como un sistema operativo agéntico. Esta actualización busca dar una nueva vida al hardware tras las críticas negativas que recibió en su estreno.",
+  "importa": "Es relevante porque representa un intento de rescate para uno de los primeros dispositivos físicos creados específicamente para aprovechar la inteligencia artificial.",
+  "categoria": "Herramientas",
+  "hue": 314
+ },
+ {
   "id": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
   "fecha": "2026-12-24T15:00:00+00:00",
@@ -4774,29 +4798,5 @@
   "importa": "Representa un avance clave hacia la autonomía comercial de los agentes de inteligencia artificial en la vida cotidiana.",
   "categoria": "Herramientas",
   "hue": 112
- },
- {
-  "id": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
-  "link": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
-  "fecha": "2026-11-13T19:37:57+00:00",
-  "fuente": "TechCrunch",
-  "imagen": "",
-  "titulo": "LangChain alcanza una valuación de 3.000 millones de dólares",
-  "resumen": "La startup enfocada en el desarrollo de agentes de inteligencia artificial logró una masiva ronda de inversión. Su plataforma para gestionar sistemas autónomos ya cuenta con siete mil clientes corporativos.",
-  "importa": "Demuestra el enorme interés del mercado por las herramientas empresariales que facilitan la creación de agentes autónomos.",
-  "categoria": "Empresas",
-  "hue": 218
- },
- {
-  "id": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
-  "link": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
-  "fecha": "2026-11-13T18:40:30+00:00",
-  "fuente": "TechCrunch",
-  "imagen": "",
-  "titulo": "Chips prohibidos de Nvidia impulsan los modelos de IA más avanzados de China",
-  "resumen": "Nuevas investigaciones revelan que los sistemas de inteligencia artificial más potentes desarrollados en China fueron entrenados utilizando procesadores de Nvidia que tenían prohibida su exportación al país asiático. Este hallazgo pone en evidencia las dificultades para hacer cumplir las restricciones comerciales tecnológicas impuestas a nivel internacional.",
-  "importa": "Demuestra la dificultad de controlar el flujo global de tecnología avanzada y plantea interrogantes sobre la efectividad de las sanciones comerciales en el sector tecnológico.",
-  "categoria": "Empresas",
-  "hue": 187
  }
 ]
