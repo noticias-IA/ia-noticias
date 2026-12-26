@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+  "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+  "fecha": "2026-12-25T23:25:29+00:00",
+  "fuente": "TechCrunch",
+  "imagen": "",
+  "titulo": "Renuncias masivas en IA por priorizar la velocidad sobre la seguridad",
+  "resumen": "Investigadores de inteligencia artificial están abandonando sus puestos ante el temor de que el desarrollo tecnológico supere los protocolos de seguridad. Esta tendencia impulsa nuevas demandas regulatorias que podrían transformar el avance hacia la superinteligencia en los próximos años.",
+  "importa": "Refleja las crecientes tensiones éticas dentro de la industria y la necesidad urgente de marcos regulatorios para el desarrollo de la IA.",
+  "categoria": "Investigación",
+  "hue": 307
+ },
+ {
   "id": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
   "fecha": "2026-12-24T22:32:42+00:00",
@@ -4786,17 +4798,5 @@
   "importa": "Esto importa porque Nvidia ha sido el principal motor financiero del sector de inteligencia artificial en los últimos años.",
   "categoria": "Empresas",
   "hue": 131
- },
- {
-  "id": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
-  "fecha": "2026-11-13T20:45:10+00:00",
-  "fuente": "The Verge",
-  "imagen": "",
-  "titulo": "OpenAI lanza ChatGPT Wallet para que sus agentes realicen compras",
-  "resumen": "OpenAI introdujo una billetera digital destinada a sus agentes de inteligencia artificial de la plataforma Dots. Esta herramienta permite que los asistentes realicen transacciones de forma automática en nombre de los usuarios.",
-  "importa": "Representa un avance clave hacia la autonomía comercial de los agentes de inteligencia artificial en la vida cotidiana.",
-  "categoria": "Herramientas",
-  "hue": 112
  }
 ]
