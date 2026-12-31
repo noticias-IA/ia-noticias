@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "fecha": "2026-12-31T12:00:00+00:00",
+  "fuente": "The Verge",
+  "imagen": "",
+  "titulo": "Los centros de datos de IA y su enorme demanda de energía",
+  "resumen": "Un nuevo centro de datos de inteligencia artificial de Meta en Luisiana planea consumir tres veces más electricidad que toda la ciudad de Nueva Orleans. Para abastecer este proyecto de 27 mil millones de dólares, la empresa de servicios públicos local propuso construir tres plantas de gas adicionales.",
+  "importa": "Ilustra el enorme desafío energético y ambiental que representa el auge de la infraestructura para la inteligencia artificial.",
+  "categoria": "Empresas",
+  "hue": 147
+ },
+ {
   "id": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
   "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
   "fecha": "2026-12-30T15:27:00+00:00",
@@ -46,6 +58,18 @@
   "importa": "Revela la vulnerabilidad creciente de los sistemas actuales y la urgente necesidad de desarrollar mejores defensas contra amenazas digitales.",
   "categoria": "Investigación",
   "hue": 269
+ },
+ {
+  "id": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "fecha": "2026-12-30T11:00:48+00:00",
+  "fuente": "The Verge",
+  "imagen": "",
+  "titulo": "Google elimina una función de IA fotográfica de sus teléfonos Pixel",
+  "resumen": "La compañía tecnológica decidió eliminar la herramienta Camera Coach, previamente promocionada para los dispositivos Pixel. Esta función de inteligencia artificial desaparecerá de forma automática de la aplicación de cámara a finales de enero.",
+  "importa": "Demuestra que las grandes empresas tecnológicas también descartan funciones impulsadas por IA poco después de haberlas lanzado al mercado.",
+  "categoria": "Herramientas",
+  "hue": 268
  },
  {
   "id": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -4774,29 +4798,5 @@
   "importa": "Modifica la privacidad y el control que los usuarios tienen sobre sus datos al interactuar con el modelo de lenguaje.",
   "categoria": "Empresas",
   "hue": 211
- },
- {
-  "id": "https://techcrunch.com/2026/11/17/as-decision-model-use-skyrockets-is-customization-is-the-next-frontier/",
-  "link": "https://techcrunch.com/2026/11/17/as-decision-model-use-skyrockets-is-customization-is-the-next-frontier/",
-  "fecha": "2026-11-17T18:10:00+00:00",
-  "fuente": "TechCrunch",
-  "imagen": "",
-  "titulo": "Personalización de modelos de decisión: la nueva frontera en IA",
-  "resumen": "A medida que el uso de modelos de decisión se dispara en el sector tecnológico, surgen nuevas estrategias para optimizar su rendimiento. Empresas como Sqwish Labs proponen entrenar estas herramientas utilizando datos propios para maximizar sus capacidades operativas.",
-  "importa": "Importa porque entrenar sistemas con información específica permite a las organizaciones obtener resultados más precisos y adaptados a sus necesidades particulares.",
-  "categoria": "Modelos",
-  "hue": 352
- },
- {
-  "id": "https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain/",
-  "link": "https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain/",
-  "fecha": "2026-11-17T18:04:16+00:00",
-  "fuente": "TechCrunch",
-  "imagen": "",
-  "titulo": "Pedestal AI consigue 4,7 millones para automatizar la cadena de suministro",
-  "resumen": "La startup Pedestal AI ha cerrado una ronda de financiación por 4,7 millones de dólares. Su propuesta utiliza inteligencia artificial agéntica para optimizar los procesos logísticos, logrando que la cadena de suministro funcione con mayor velocidad y confiabilidad.",
-  "importa": "Demuestra cómo la inversión de capital se vuelca hacia soluciones de agentes autónomos para resolver problemas complejos de logística industrial.",
-  "categoria": "Empresas",
-  "hue": 53
  }
 ]
