@@ -1,5 +1,53 @@
 [
  {
+  "id": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "fecha": "2027-01-01T16:56:47+00:00",
+  "fuente": "The Verge",
+  "imagen": "",
+  "titulo": "Anthropic envió por error datos de usuarios a una plataforma externa",
+  "resumen": "La empresa Anthropic reconoció que, durante más de dos años, compartió de manera involuntaria títulos de conversaciones del asistente Claude y datos de ubicación con Sift, un servicio externo de prevención de fraude. La compañía admitió su error y señaló que esa información no era necesaria para los fines de dicha plataforma.",
+  "importa": "Este incidente expone fallas en la privacidad y el manejo de información sensible de los usuarios por parte de una de las principales empresas de inteligencia artificial.",
+  "categoria": "Empresas",
+  "hue": 139
+ },
+ {
+  "id": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+  "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+  "fecha": "2027-01-01T13:00:00+00:00",
+  "fuente": "The Verge",
+  "imagen": "",
+  "titulo": "Nuevas leyes tecnológicas para 2027 imponen regulaciones a la inteligencia artificial",
+  "resumen": "Entraron en vigencia normativas en varios estados para frenar los riesgos de salud mental en línea, el consumo energético y el uso de deepfakes no revelados. Las medidas prohíben feeds algorítmicos para menores y exigen mayor transparencia a las empresas de modelos avanzados.",
+  "importa": "Es relevante porque marca un endurecimiento en el control legal sobre el desarrollo y la aplicación de la inteligencia artificial.",
+  "categoria": "Regulación",
+  "hue": 189
+ },
+ {
+  "id": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "fecha": "2026-12-31T19:27:58+00:00",
+  "fuente": "TechCrunch",
+  "imagen": "",
+  "titulo": "La inteligencia artificial genera métodos matemáticos desconocidos",
+  "resumen": "Sistemas avanzados de inteligencia artificial están desarrollando conceptos matemáticos totalmente nuevos e inusuales. Estos enfoques resultan tan extraños que incluso los especialistas en la materia están intentando comprender su lógica.",
+  "importa": "Esto demuestra que la IA podría superar los límites del conocimiento humano actual y acelerar descubrimientos científicos revolucionarios.",
+  "categoria": "Investigación",
+  "hue": 297
+ },
+ {
+  "id": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+  "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+  "fecha": "2026-12-31T18:30:00+00:00",
+  "fuente": "TechCrunch",
+  "imagen": "",
+  "titulo": "El cementerio de la inteligencia artificial: proyectos y startups que fracasaron",
+  "resumen": "Diversas iniciativas tecnológicas del sector de la inteligencia artificial han quedado en el camino debido a retrasos y expectativas incumplidas. El listado incluye desde los conocidos tropiezos de asistentes virtuales hasta lanzamientos fallidos de aplicaciones muy esperadas por los usuarios.",
+  "importa": "Conocer los proyectos fallidos ayuda a comprender los riesgos financieros y técnicos que enfrentan las grandes empresas en el mercado actual de la IA.",
+  "categoria": "Empresas",
+  "hue": 65
+ },
+ {
   "id": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
   "fecha": "2026-12-31T12:00:00+00:00",
@@ -10,6 +58,18 @@
   "importa": "Ilustra el enorme desafío energético y ambiental que representa el auge de la infraestructura para la inteligencia artificial.",
   "categoria": "Empresas",
   "hue": 147
+ },
+ {
+  "id": "https://huggingface.co/blog/agentic-resource-discovery",
+  "link": "https://huggingface.co/blog/agentic-resource-discovery",
+  "fecha": "2026-12-31T00:00:00+00:00",
+  "fuente": "Hugging Face",
+  "imagen": "",
+  "titulo": "Hugging Face lanza Banyan para conectar agentes de IA con datos abiertos",
+  "resumen": "La plataforma presentó Agentic Resource Discovery 1.0 junto con Banyan, un nuevo sistema diseñado para vincular a los agentes inteligentes con fuentes de información pública en tiempo real. Esta herramienta facilita que los modelos accedan y utilicen datos distribuidos por todo el mundo de manera eficiente.",
+  "importa": "Es fundamental porque amplía las capacidades de los agentes autónomos para interactuar con información externa y actualizada.",
+  "categoria": "Herramientas",
+  "hue": 97
  },
  {
   "id": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -4738,65 +4798,5 @@
   "importa": "Este cambio estratégico impacta de lleno en el comercio tecnológico global y en la competencia geopolítica por el dominio de la infraestructura de inteligencia artificial.",
   "categoria": "Empresas",
   "hue": 216
- },
- {
-  "id": "https://techcrunch.com/2026/11/18/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds/",
-  "link": "https://techcrunch.com/2026/11/18/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds/",
-  "fecha": "2026-11-18T13:00:00+00:00",
-  "fuente": "TechCrunch",
-  "imagen": "",
-  "titulo": "Nvidia aclara bajo qué condiciones financiará a los proveedores de la nube",
-  "resumen": "La compañía tecnológica estableció las reglas para respaldar préstamos destinados a nuevos centros de datos. La financiamiento solo aplicará si estas empresas logran asegurar capital independiente y completan las instalaciones con hardware de la marca.",
-  "importa": "Esto revela la estrategia financiera de Nvidia para mitigar riesgos mientras impulsa la expansión de la infraestructura global para IA.",
-  "categoria": "Empresas",
-  "hue": 18
- },
- {
-  "id": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
-  "link": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
-  "fecha": "2026-11-17T19:32:11+00:00",
-  "fuente": "TechCrunch",
-  "imagen": "",
-  "titulo": "Model ML recauda 250 millones de dólares para automatizar la banca de inversión",
-  "resumen": "La startup Model ML consiguió una nueva ronda de financiación por 250 millones de dólares, alcanzando una valoración de 1.500 millones. La empresa desarrolla tecnología de inteligencia artificial destinada a automatizar tareas repetitivas en el sector de la banca de inversión.",
-  "importa": "Demuestra el fuerte interés de los inversores por aplicar la automatización y la inteligencia artificial en procesos financieros complejos.",
-  "categoria": "Empresas",
-  "hue": 244
- },
- {
-  "id": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
-  "link": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
-  "fecha": "2026-11-17T19:02:20+00:00",
-  "fuente": "TechCrunch",
-  "imagen": "",
-  "titulo": "Google amplía las funciones autónomas de Gemini para gestionar tareas y compras",
-  "resumen": "Google extendió el alcance del modo de tareas en Gemini, su sistema de inteligencia artificial. Esta actualización permite a los usuarios coordinar llamadas, acceder a sitios web de forma automatizada y realizar transacciones de compra.",
-  "importa": "Demuestra el avance de los asistentes virtuales hacia la ejecución autónoma de acciones complejas en nombre de los usuarios.",
-  "categoria": "Herramientas",
-  "hue": 208
- },
- {
-  "id": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
-  "link": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
-  "fecha": "2026-11-17T18:58:01+00:00",
-  "fuente": "The Verge",
-  "imagen": "",
-  "titulo": "Google renombra a su agente Spark como Tasks y lo ofrece de forma gratuita",
-  "resumen": "Google relanzó su asistente de inteligencia artificial Spark bajo el nombre de Tasks y eliminó su costo de uso. La herramienta, impulsada por el modelo Gemini 4 Hydrogen, permite planificar comidas, organizar agendas y analizar correos electrónicos en busca de gastos recurrentes.",
-  "importa": "Democratiza el acceso a funciones avanzadas de gestión personal basadas en inteligencia artificial de última generación.",
-  "categoria": "Herramientas",
-  "hue": 271
- },
- {
-  "id": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
-  "link": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
-  "fecha": "2026-11-17T18:48:23+00:00",
-  "fuente": "TechCrunch",
-  "imagen": "",
-  "titulo": "Google guardará los chats de Gemini por dos meses aunque el historial esté apagado",
-  "resumen": "La compañía tecnológica modificó su política de almacenamiento y conservará las conversaciones de su asistente virtual durante sesenta días a nivel mundial. Este cambio se implementará de forma progresiva en las próximas semanas para todos los usuarios.",
-  "importa": "Modifica la privacidad y el control que los usuarios tienen sobre sus datos al interactuar con el modelo de lenguaje.",
-  "categoria": "Empresas",
-  "hue": 211
  }
 ]
