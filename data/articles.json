@@ -1,5 +1,17 @@
 [
  {
+  "id": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "fecha": "2027-01-01T21:08:31+00:00",
+  "fuente": "The Verge",
+  "imagen": "",
+  "titulo": "Plaid sufre filtración de datos y audios privados",
+  "resumen": "La popular marca de grabadoras de voz con inteligencia artificial, Plaid, sufrió una filtración de seguridad. Un ciberdelincuente logró acceder a archivos de audio, transcripciones y resúmenes automatizados de conversaciones privadas.",
+  "importa": "Este incidente expone los graves riesgos de privacidad asociados al almacenamiento en la nube de información confidencial capturada por dispositivos de inteligencia artificial.",
+  "categoria": "Empresas",
+  "hue": 150
+ },
+ {
   "id": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
   "fecha": "2027-01-01T16:56:47+00:00",
@@ -4786,17 +4798,5 @@
   "importa": "Es relevante porque marca el regreso de un pionero de la industria que busca integrar la IA generativa en la narrativa interactiva de los videojuegos.",
   "categoria": "Herramientas",
   "hue": 192
- },
- {
-  "id": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
-  "link": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
-  "fecha": "2026-11-18T13:01:05+00:00",
-  "fuente": "The Verge",
-  "imagen": "",
-  "titulo": "Nvidia frena la exportación de sus chips de inteligencia artificial a China",
-  "resumen": "A pesar de contar con la autorización de la Casa Blanca obtenida en diciembre, Nvidia decidió suspender el envío de sus procesadores avanzados para IA al mercado chino. La medida fue confirmada por la directora ejecutiva interina, Colette Kress, durante una conferencia financiera.",
-  "importa": "Este cambio estratégico impacta de lleno en el comercio tecnológico global y en la competencia geopolítica por el dominio de la infraestructura de inteligencia artificial.",
-  "categoria": "Empresas",
-  "hue": 216
  }
 ]
